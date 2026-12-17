@@ -15,6 +15,7 @@ mac（Muse席）が日常運用で使う定型スクリプトの版管理用リ�
 - `memory_edge.py` — サブmemory接続運用（flag / verify / log-open / audit-data）
 - `migrate_agent_rooms.py`
 - `safe_commit.py`
+- `seat_dashboard_snapshot.py` — 席ダッシュボード集約JSON生成
 - `threads_follow.py`
 - `mini-backup.sh`
 - `mt4-mini.sh`
