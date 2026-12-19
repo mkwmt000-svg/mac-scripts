@@ -22,7 +22,7 @@ ROOTS = [
 DOC_EXTS = {".md", ".txt", ".json", ".jsonl", ".csv", ".yaml", ".yml"}
 SKIP_DIRS = {"node_modules", ".git", "__pycache__", ".venv", "venv", "dist", "build", ".next"}
 MAX_READ = 16384
-MAX_ENTRIES = 400
+MAX_ENTRIES = 1000
 
 
 def summarize(path, ext):
